@@ -1,0 +1,126 @@
+/* GENERAL */
+body {
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #b00000; /* Fondo rojo */
+    color: #f1f1f1;
+}
+
+#container {
+    width: 90%;
+    margin: 0 auto;
+    border: 1px solid #440000;
+    background-color: #b00000; /* Fondo rojo */
+}
+
+/* HEADER */
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #440000;
+    padding: 10px;
+    background-color: #b00000; /* Fondo rojo */
+}
+
+#logo img {
+    max-height: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+#slogan {
+    flex-grow: 1;
+    text-align: center;
+}
+
+#slogan h1 {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+    color: #fff;
+}
+
+/* MAIN CONTENT */
+#main {
+    display: flex;
+    background-color: #b00000; /* Fondo rojo */
+}
+
+/* LINKS LATERALES */
+#links {
+    width: 25%;
+    border-right: 1px solid #440000;
+    padding: 15px;
+    background-color: #b00000; /* Fondo rojo */
+    color: #f1f1f1;
+}
+
+#links h3 {
+    text-align: left;
+    color: #fff;
+}
+
+#links ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#links ul li {
+    margin-bottom: 10px;
+}
+
+#links ul li a {
+    text-decoration: none;
+    color: #f1f1f1;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+#links ul li a:hover {
+    color: #ffcccb; /* Efecto hover más claro */
+}
+
+/* INFORMACIÓN */
+#info {
+    width: 75%;
+    padding: 20px;
+    background-color: #b00000; /* Fondo rojo */
+    color: #f1f1f1;
+}
+
+/* FOOTER */
+#footer {
+    text-align: center;
+    border-top: 1px solid #440000;
+    padding: 10px;
+    background-color: #b00000; /* Fondo rojo */
+    font-size: 14px;
+}
+
+/* GALERÍA DE IMÁGENES */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    background-color: #b00000; /* Fondo rojo */
+}
+
+.galeria .imagen img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.6); /* Sombra oscura para resaltar en rojo */
+}
+
+/* Imagen principal en index centrada y grande */
+.img-index {
+    display: block;
+    margin: 40px auto 30px auto;
+    max-width: 400px;
+    width: 90%;
+    height: auto;
+}
